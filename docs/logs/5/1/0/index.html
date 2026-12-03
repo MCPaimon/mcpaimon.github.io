@@ -2,65 +2,12 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Change Log 5.1.0 — MCAgents | MCPaimon</title>
-  <meta name="description" content="Release notes for MCAgents version 5.1.0 — an internal tidy-up of the plugin's core entry point, with no change to how it behaves.">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23767f8d'/%3E%3Ctext x='16' y='22' font-family='Arial' font-size='16' font-weight='bold' fill='white' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E">
-  <link rel="stylesheet" href="../../../../styles/main/style.css">
-  <link rel="stylesheet" href="../../../../styles/logs/logs.css">
+  <title>Moved</title>
+  <meta name="robots" content="noindex">
+  <link rel="canonical" href="https://mcengine.github.io/mcpaimon/mcagents/logs/5/1/0/">
+  <meta http-equiv="refresh" content="0; url=https://mcengine.github.io/mcpaimon/mcagents/logs/5/1/0/">
 </head>
-<body data-page="logs" data-root="../../../../">
-  <header class="site-header" data-site-header></header>
-
-  <main>
-    <nav class="breadcrumbs" aria-label="Breadcrumb">
-      <a href="../../../../">MCAgents</a><span class="sep">/</span>
-      <a href="../../../">Change Logs</a><span class="sep">/</span><span>5.1.0</span>
-    </nav>
-
-    <section>
-      <span class="eyebrow">Release notes</span>
-      <h1>Change Log — 5.1.0</h1>
-      <p class="section-intro">Permalink for version 5.1.0.</p>
-    </section>
-
-    <div class="logs-layout">
-      <article class="log-entry">
-        <div class="log-entry__head">
-          <span class="log-entry__version">5.1.0</span>
-          <span class="log-entry__date">2026-08-04 &middot; Housekeeping under the hood</span>
-        </div>
-        <p class="lead">A maintenance release. The plugin's core entry point was reorganised internally so it is easier to work on; nothing you configure, run, or build against has changed.</p>
-
-        <div class="log-section">
-          <h3><span class="log-tag log-tag--improve">Changed</span> The plugin's core was reorganised</h3>
-          <ul>
-            <li>One class had grown to carry nearly everything the plugin does at once: encrypting stored keys, resolving which provider and account a request belongs to, driving the multi-step reasoning loop that answers a prompt, and holding the registered tools, categories, and saved prompts.</li>
-            <li>Each of those is now a separate, focused part with a single job. The entry point keeps its role as the one door into the plugin and hands each request on to the part that owns it.</li>
-            <li>Two pieces of repeated logic inside the reasoning loop were merged into one, so a fix there now applies everywhere instead of needing to be made twice.</li>
-            <li>The practical effect is on maintenance rather than behaviour: a bug in one area is now isolated to one small file, and new capabilities have an obvious place to go.</li>
-          </ul>
-        </div>
-
-        <div class="log-section">
-          <h3><span class="log-tag log-tag--note">Note</span> Nothing to do when upgrading</h3>
-          <ul>
-            <li>There is no configuration change and nothing to migrate. Drop the new build in place of 5.0.0 and carry on.</li>
-            <li>Commands, permissions, agents, tools, saved prompts, testing, and every storage backend behave exactly as they did in 5.0.0.</li>
-            <li>Add-ons do not need rebuilding. The plugin's public interface is unchanged &mdash; every method an add-on calls is still there, with the same name and the same arguments.</li>
-            <li>The downloads are unchanged too: the universal <code>MCAgents</code> jar still detects your server at startup, and the three per-server builds are still published alongside it.</li>
-          </ul>
-        </div>
-      </article>
-
-      <aside class="logs-nav" aria-label="Log versions" data-logs-nav data-current="MCAgents:5.1.0" data-back="logs/"></aside>
-    </div>
-  </main>
-
-  <footer class="site-footer" data-site-footer></footer>
-
-  <script src="../../../../scripts/main/chrome.js"></script>
-  <script src="../../../../scripts/logs/logs-nav.js"></script>
-  <script src="../../../../scripts/main/script.js"></script>
+<body>
+  <p>This page moved to <a href="https://mcengine.github.io/mcpaimon/mcagents/logs/5/1/0/">https://mcengine.github.io/mcpaimon/mcagents/logs/5/1/0/</a>.</p>
 </body>
 </html>

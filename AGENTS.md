@@ -1,16 +1,9 @@
-# Agent Instructions
+# mcpaimon.github.io
 
-This repository's agent instructions are maintained as a **portable instruction
-set** under [`.agents/`](.agents/). This file is intentionally universal: the
-same `AGENTS.md` is used across every repository, and all the actual rules live
-in `.agents/`.
+This repository only serves redirects. The MCPaimon documentation moved to
+`MCEngine/mcengine.github.io`, under `docs/mcpaimon/`, and is published at
+<https://mcengine.github.io/mcpaimon/>.
 
-**Start with [`.agents/INDEX.md`](.agents/INDEX.md)**, which indexes every rule
-and reference file, then read the files it points to before making any change.
-
-| Area | Where |
-|---|---|
-| Index of everything | [`.agents/INDEX.md`](.agents/INDEX.md) |
-| Behavioural rules (iron rules, execution) | [`.agents/rules/`](.agents/rules/) |
-| Git & branching workflow | [`.agents/git/`](.agents/git/) |
-| Repository architecture, templates, and this site's structure | [`.agents/architecture/`](.agents/architecture/) |
+* `docs/` holds one redirect page per old URL, plus `404.html` that sends any
+  other old link to the MCPaimon page.
+* Do not add documentation here. Update `MCEngine/mcengine.github.io` instead.
